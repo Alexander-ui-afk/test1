@@ -1,3 +1,3 @@
 <?php 
 
-echo 'New site';
+echo 'New site test2';
